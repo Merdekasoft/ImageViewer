@@ -1,0 +1,46 @@
+# Build artifacts
+build/
+_CPack_Packages/
+*.deb
+*.rpm
+*.dmg
+*.exe
+*.msi
+*.AppImage
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+*.cmake
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.orig
+*.tmp
+*.bak
+
+# Qt
+*.qm
+*.ts
+
+# Compiled objects
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="image/vnd.microsoft.icon">
+    <comment>Windows icon</comment>
+    <glob pattern="*.ico"/>
+    <glob pattern="*.ICON"/>
+    <icon name="image-x-icon"/>
+  </mime-type>
+  <mime-type type="image/x-cur">
+    <comment>Windows cursor</comment>
+    <glob pattern="*.cur"/>
+    <glob pattern="*.CUR"/>
+    <icon name="image-x-cur"/>
+  </mime-type>
+  <mime-type type="image/vnd.djvu">
+    <comment>DjVu image</comment>
+    <glob pattern="*.djvu"/>
+    <glob pattern="*.DJVU"/>
+    <glob pattern="*.djv"/>
+    <icon name="image-x-djvu"/>
+  </mime-type>
+  <mime-type type="image/pict">
+    <comment>Macintosh PICT image</comment>
+    <glob pattern="*.pict"/>
+    <glob pattern="*.PICT"/>
+    <glob pattern="*.pct"/>
+    <icon name="image-x-pict"/>
+  </mime-type>
+  <mime-type type="image/x-portable-bitmap">
+    <comment>Portable bitmap</comment>
+    <glob pattern="*.pbm"/>
+    <glob pattern="*.PBM"/>
+    <icon name="image-x-portable-bitmap"/>
+  </mime-type>
+  <mime-type type="image/x-portable-graymap">
+    <comment>Portable graymap</comment>
+    <glob pattern="*.pgm"/>
+    <glob pattern="*.PGM"/>
+    <icon name="image-x-portable-graymap"/>
+  </mime-type>
+  <mime-type type="image/x-portable-anymap">
+    <comment>Portable anymap</comment>
+    <glob pattern="*.pnm"/>
+    <glob pattern="*.PNM"/>
+    <icon name="image-x-portable-anymap"/>
+  </mime-type>
+  <mime-type type="image/x-raw">
+    <comment>Raw image</comment>
+    <glob pattern="*.raw"/>
+    <glob pattern="*.RAW"/>
+    <icon name="image-x-raw"/>
+  </mime-type>
+  <mime-type type="image/x-ora">
+    <comment>OpenRaster image</comment>
+    <glob pattern="*.ora"/>
+    <glob pattern="*.ORA"/>
+    <icon name="image-x-ora"/>
+  </mime-type>
+  <mime-type type="image/x-qoi">
+    <comment>Quite OK Image</comment>
+    <glob pattern="*.qoi"/>
+    <glob pattern="*.QOI"/>
+    <icon name="image-x-qoi"/>
+  </mime-type>
+  <mime-type type="image/x-exr">
+    <comment>OpenEXR image</comment>
+    <glob pattern="*.exr"/>
+    <glob pattern="*.EXR"/>
+    <icon name="image-x-exr"/>
+  </mime-type>
+  <mime-type type="image/x-hdr">
+    <comment>High dynamic range image</comment>
+    <glob pattern="*.hdr"/>
+    <glob pattern="*.HDR"/>
+    <icon name="image-x-hdr"/>
+  </mime-type>
+  <mime-type type="image/bmp">
+    <comment>Bitmap image</comment>
+    <glob pattern="*.bmp"/>
+    <glob pattern="*.BMP"/>
+  </mime-type>
+  <mime-type type="image/gif">
+    <comment>GIF image</comment>
+    <glob pattern="*.gif"/>
+    <glob pattern="*.GIF"/>
+  </mime-type>
+  <mime-type type="image/jpeg">
+    <comment>JPEG image</comment>
+    <glob pattern="*.jpg"/>
+    <glob pattern="*.JPG"/>
+    <glob pattern="*.jpeg"/>
+    <glob pattern="*.JPEG"/>
+    <glob pattern="*.jpe"/>
+    <glob pattern="*.JPE"/>
+  </mime-type>
+  <mime-type type="image/png">
+    <comment>PNG image</comment>
+    <glob pattern="*.png"/>
+    <glob pattern="*.PNG"/>
+  </mime-type>
+  <mime-type type="image/tiff">
+    <comment>TIFF image</comment>
+    <glob pattern="*.tif"/>
+    <glob pattern="*.TIF"/>
+    <glob pattern="*.tiff"/>
+    <glob pattern="*.TIFF"/>
+  </mime-type>
+  <mime-type type="image/svg+xml">
+    <comment>SVG image</comment>
+    <glob pattern="*.svg"/>
+    <glob pattern="*.SVG"/>
+    <glob pattern="*.svgz"/>
+    <glob pattern="*.SVGZ"/>
+  </mime-type>
+  <mime-type type="image/webp">
+    <comment>WebP image</comment>
+    <glob pattern="*.webp"/>
+    <glob pattern="*.WEBP"/>
+  </mime-type>
+  <mime-type type="image/heic">
+    <comment>HEIC image</comment>
+    <glob pattern="*.heic"/>
+    <glob pattern="*.HEIC"/>
+  </mime-type>
+  <mime-type type="image/heif">
+    <comment>HEIF image</comment>
+    <glob pattern="*.heif"/>
+    <glob pattern="*.HEIF"/>
+  </mime-type>
+  <mime-type type="image/avif">
+    <comment>AVIF image</comment>
+    <glob pattern="*.avif"/>
+    <glob pattern="*.AVIF"/>
+  </mime-type>
+  <mime-type type="image/jp2">
+    <comment>JPEG 2000 image</comment>
+    <glob pattern="*.jp2"/>
+    <glob pattern="*.JP2"/>
+  </mime-type>
+  <mime-type type="image/jpx">
+    <comment>JPEG 2000 extended image</comment>
+    <glob pattern="*.jpx"/>
+    <glob pattern="*.JPX"/>
+  </mime-type>
+  <mime-type type="image/jxl">
+    <comment>JPEG XL image</comment>
+    <glob pattern="*.jxl"/>
+    <glob pattern="*.JXL"/>
+  </mime-type>
+  <mime-type type="image/x-photoshop">
+    <comment>Photoshop image</comment>
+    <glob pattern="*.psd"/>
+    <glob pattern="*.PSD"/>
+  </mime-type>
+  <mime-type type="image/x-xcf">
+    <comment>GIMP XCF image</comment>
+    <glob pattern="*.xcf"/>
+    <glob pattern="*.XCF"/>
+  </mime-type>
+</mime-info>
